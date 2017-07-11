@@ -8,7 +8,7 @@ system and are shared to all connected OneNote clients.
 In this wiki you find system requirements, installation instructions, and user guides
 for the _OneNote Tagging Kit_
 
-**Latest stable version 3.1**: [Download](https://onenotetaggingkit.codeplex.com/downloads/get/1661946)
+**Latest stable version 3.2**: [Download](https://github.com/WetHat/OnenoteTaggingKit/releases/download/v3.2/SetupTaggingKitWiX.3.2.6401.32978.msi)
 
 ![Screenshot](https://github.com/WetHat/OnenoteTaggingKit/wiki/images/TaggingKitIntro.png)
 
