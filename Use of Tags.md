@@ -16,7 +16,7 @@ The OneNote Tagging Kit supports both discovery methods (browse by tag and
 facetted search)
 
 For background information on how page tags improves note management in
-OneNote see: How do Page Tags Improve Note Management in OneNote?
+OneNote see: [[Organizing Notes with Page Tags]]
 
 Can you use the OneNote built in tagging system to achieve this? The short answer is: not quite.
 These tags are labor intensive to manage, not easily shareable among multiple devices or users.
