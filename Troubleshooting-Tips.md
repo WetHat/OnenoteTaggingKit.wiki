@@ -1,5 +1,3 @@
-# Troubleshooting Tips
-
 If the problem you are having is not covered below,
 please also check the
 [Issues](https://github.com/WetHat/OnenoteTaggingKit/issues) page.
