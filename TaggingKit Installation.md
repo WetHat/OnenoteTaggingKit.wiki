@@ -8,6 +8,6 @@
    The OneNote Tagging Kit actions should now be available on the Home tab in
    the Page Tags command group (next to the built-in Tags command group):
 
-   ![Home Tab](images/TaggingKitRibbon.png)
+   ![Home Tab](https://github.com/WetHat/OnenoteTaggingKit/wiki/images/TaggingKitRibbon.png)
 
 See [[Troubleshooting Tips]] if anything went wrong

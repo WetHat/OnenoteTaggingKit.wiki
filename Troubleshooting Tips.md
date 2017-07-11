@@ -10,7 +10,7 @@ When submitting a new issue make sure you also attach the add-in's logfile.
 To locate the logfile open  _Settings_ and select the _About_ tab.
 The logfile location is at the bottom of the dialog: 
 
-![Screenshot](images/TroubleshootingTips_log.png)
+![Screenshot](https://github.com/WetHat/OnenoteTaggingKit/wiki/images/TroubleshootingTips_log.png)
 
 ----
 * TODO [The Tagging Kit command group does not show up in the OneNote ribbon bar ](Tagging-Kit-command-group-not-present)
