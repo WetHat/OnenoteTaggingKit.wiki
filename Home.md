@@ -2,10 +2,11 @@
 
 ![Logo](https://github.com/WetHat/OnenoteTaggingKit/wiki/images/logo64x64.png)
 The _OneNoteTaggingKit_ is a free to-use add-in
-to add page tagging to OneNote for the desktop.
+to add page tagging to OneNote for the desktop. Page tags are based on the built-in OneNotetagging
+system and are shared to all connected OneNote clients.
 
-Page tags are based on the built-in OneNotetagging system and are shared to all
-connected OneNote clients.
+In this wiki you find system requirements, installation instructions, and user guides
+for the _OneNote Tagging Kit_
 
 **Latest stable version 3.1**: [Download](https://onenotetaggingkit.codeplex.com/downloads/get/1661946)
 

@@ -1,7 +1,7 @@
 # Working with the Search Result
 
 
-![Search Result](images/SearchResult.png)
+![Search Result](https://github.com/WetHat/OnenoteTaggingKit/wiki/images/SearchResult.png)
 
 When links in the _Found Pages_ panel are tapped or clicked, OneNote navigates
 to the corresponding page. 
