@@ -12,6 +12,7 @@ The logfile location is at the bottom of the dialog:
 
 ----
 * [[The Tagging Kit command group does not show up in the OneNote ribbon bar|Tagging Kit Not Shown in Ribbon]]
+* [[No Tags Shown in Search and Manage Settings]]
 * [[Exception from HRESULT: 0x8004200C|0x8004200C]]
 * [[Exception from HRESULT: 0x80042019|0x80042019]]
 ----
