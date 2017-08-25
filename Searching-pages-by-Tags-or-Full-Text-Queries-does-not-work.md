@@ -8,7 +8,7 @@ Any combination of the behaviors below:
 
 # Cause
 
-One of the recent Windows updates (particularly the Windows 10 Creators update 1703) broke the _Windows Search Service_ integration of _OneNote 365 / 2016_ (A defect report has been sent to Microsoft). The _Tagging Kit_ uses the
+One of the Office 365 updates around April/May broke the integration of OneNote 32-bit with the _Windows Search Service_ (A defect report has been sent to Microsoft). The _Tagging Kit_ uses the
 _Windows Search Service_ to find pages by tags and full text queries. Any search for OneNote items using the _Windows Search Service_ returns no results
 
 # Solution
