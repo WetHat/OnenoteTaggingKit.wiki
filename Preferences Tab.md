@@ -1,22 +1,34 @@
 # The _Preferences_ Tab
 
-In the _Dialog Preferences_ section (1) you can disable or enable
-the _always on top_ behavior of the _Tag Pages_ or _Find Tagged Pages_ dialog.
+![Preferences Tab](https://github.com/WetHat/OnenoteTaggingKit/wiki/images/PreferencesTab.png)
+1. In the _Dialog Preferences_ section (1) you can disable or enable
+   the _always on top_ behavior of the _Tag Pages_ or _Find Tagged Pages_ dialog.
 
-The _Operating System Integration_ section (2) allows select or deselect the
-_Windows Search Service_ for full text search. By default this option is **off**
-because one of the recent Windows updates (particularly the Windows 10 Creators
-update 1703) broke the _Windows Search Service_ integration
-of OneNote 365 / 2016. As a consequence the tagging kit add-in no
-longer could find pages by tags or full text search.
-A defect report has been sent to Microsoft already.
+2. The _Operating System Integration_ section (2) allows select or deselect the
+   _Windows Search Service_ for finding page tags. By default this option is **on**.
 
-When this option is unchecked a slower, alternative approach for
-finding page tags is used.  On Systems where the OneNote / _Windows Search Service_
-integration still works, this option can be checked to find tagged pages.
+   When this option is unchecked a slower, alternative approach for
+   finding page tags is used. Unchecking this option may be necessary on systems where the OneNote / _Windows Search Service_
+   integration is broken (this happened recently when an OneNote upgrade broke the search service integration due to a bug
+   in the installer).
 
-For full text search currently no alternative exists.
-Hence searching by text in the _Tagging Kit_ may return no results.
-Here we need to wait for a Microsoft fix.
+3. In the _Tag Options_ section (3) the one of the following tag formats can be chosen:
+   * **Capitalized** - The first character of each tag is changed to uppercase. If a
+     tag has multiple words separated by space, the first character of each word is
+     changed to uppercase.
 
->![Preferences Tab](https://github.com/WetHat/OnenoteTaggingKit/wiki/images/PreferencesTab.png)
+     For example: Tag input _documentation_ is changed to _Documentation_
+   
+   * **HashTag** - The tag is formatted as a [hashtag](https://en.wikipedia.org/wiki/Hashtag),
+     by placing the number sign or pound sign # (also known as the hash character) in front of
+     a tag word or unspaced phrase.
+
+     For example tag input _Documentation_ is changed to _#documentation_
+
+   * **As Entered** - The tag entered by the user is used _as typed_. No formatting is applied.
+     Multi-word tags can be separated by spaces.
+   
+   **Note**: Tag formatting is applied to new tags only. Tag existing prior to changing
+   this option are not affected.
+
+
