@@ -1,21 +1,23 @@
 # Welcome to the OnenoteTaggingKit wiki!
 
-The _OneNoteTaggingKit_ is a free to-use add-in
-to add page tagging to OneNote for the desktop. Page tags are based on the built-in OneNotetagging
+The _OneNoteTaggingKit_ is a free to-use add-in to add page tagging to
+OneNote for the desktop. Page tags are based on the built-in OneNote tagging
 system and are shared to all connected OneNote clients.
+
+In this wiki you find system requirements, installation instructions, and user guides
+for the _OneNote Tagging Kit_
 
 <img align="middle" src="https://github.com/WetHat/OnenoteTaggingKit/wiki/images/logo64x64.png" />
 <b>Download latest release</b>: <a href="https://github.com/WetHat/OnenoteTaggingKit/releases/download/v3.3/SetupTaggingKitWiX.3.3.6631.38362.msi">SetupTaggingKitWiX.3.3.msi</a>
 
-... See [Releases](https://github.com/WetHat/OnenoteTaggingKit/releases) for
+*  See also [Releases](https://github.com/WetHat/OnenoteTaggingKit/releases) for
 release notes and history.
-
-In this wiki you find system requirements, installation instructions, and user guides
-for the _OneNote Tagging Kit_
-
-![Screenshot](https://github.com/WetHat/OnenoteTaggingKit/wiki/images/TaggingKitIntro.png)
+* To install or upgrade the add-in please follow the instructions on the
+  [[TaggingKit Installation]] page.
 
 ## Feature Summary:
+
+![Screenshot](https://github.com/WetHat/OnenoteTaggingKit/wiki/images/TaggingKitIntro.png)
 
 * Page Tags can be added/removed from pages on-the-fly
 * Search refinement using page tags (facetted search)
@@ -35,11 +37,6 @@ for the _OneNote Tagging Kit_
 * .net 4.5
 
 To check your version of OneNote see [[OneNote Version Check]]
-
-## Installation and Upgrade
-
-To install or upgrade the add-in please follow the instructions on the
-[[TaggingKit Installation]] page carefully.
 
 ## Reporting Bugs and Requesting Features
 
