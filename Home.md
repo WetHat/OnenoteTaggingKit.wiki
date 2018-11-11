@@ -43,7 +43,7 @@ To install or upgrade the add-in please follow the instructions on the
 
 ## Reporting Bugs and Requesting Features
 
-If you think the tagging kit is not working as it should, please check the [troubleshooting tips](https://github.com/WetHat/OnenoteTaggingKit/wiki/Troubleshooting-Tips)
+If you think the _TaggingKit_ is not working as it should, please check the [troubleshooting tips](https://github.com/WetHat/OnenoteTaggingKit/wiki/Troubleshooting-Tips)
 
 Any ideas for improvements? Please create a [feature request](https://github.com/WetHat/OnenoteTaggingKit/issues)
 
@@ -54,4 +54,15 @@ Any ideas for improvements? Please create a [feature request](https://github.com
 * [[Manage Settings]]
 * [[Sharing Tag Suggestions with others|Sharing Tag Suggestions]] 
 
-![Logo](https://github.com/WetHat/OnenoteTaggingKit/wiki/images/logo100x100.png)
+![Logo](https://github.com/WetHat/OnenoteTaggingKit/wiki/images/logo100x100.png
+
+# TaggingKit Development Requirements
+Following tools are required to develop your own version of the _TaggingKit_:
+
+* VisualStudio 2017. See [Install Visual Studio 2017](https://docs.microsoft.com/en-us/visualstudio/install/install-visual-studio?view=vs-2017)
+* Windows Installer Toolset [WiX](http://wixtoolset.org/).
+  Get the [recommemded build](http://wixtoolset.org/releases/)
+* Sandcastle Help File Builder (SHFB) for building help files with the Sandcastle tools.
+  Get the latest release for GitHub [EWSoftware/SHFB ](https://github.com/EWSoftware/SHFB/releases)
+* If you want to manage your clone of the _TaggingKit_ on GitHub it is also recommended to use the _Git_ distributed version control system: Get it from the
+  the [Git - Downloads](https://git-scm.com/downloads) page. 
