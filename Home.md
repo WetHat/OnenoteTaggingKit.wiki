@@ -5,7 +5,7 @@ to add page tagging to OneNote for the desktop. Page tags are based on the bu
 system and are shared to all connected OneNote clients.
 
 <img align="middle" src="https://github.com/WetHat/OnenoteTaggingKit/wiki/images/logo64x64.png" />
-<b>Download latest release</b>: <a href="https://github.com/WetHat/OnenoteTaggingKit/releases/download/v3.2/SetupTaggingKitWiX.3.2.6401.32978.msi">SetupTaggingKitWiX.3.2.6401.32978.msi</a>
+<b>Download latest release</b>: <a href="https://github.com/WetHat/OnenoteTaggingKit/releases/download/v3.3/SetupTaggingKitWiX.3.3.6631.38362.msi">SetupTaggingKitWiX.3.3.msi</a>
 
 ... See [Releases](https://github.com/WetHat/OnenoteTaggingKit/releases) for
 release notes and history.
