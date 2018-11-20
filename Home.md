@@ -8,7 +8,7 @@ In this wiki you find system requirements, installation instructions, and user g
 for the _OneNote Tagging Kit_
 
 <img align="middle" src="https://github.com/WetHat/OnenoteTaggingKit/wiki/images/logo64x64.png" />
-<b>Download latest release</b>: <a href="https://github.com/WetHat/OnenoteTaggingKit/releases/download/v3.3/SetupTaggingKitWiX.3.3.6631.38362.msi">SetupTaggingKitWiX.3.3.msi</a>
+<b>Download latest release</b>: <a href="https://github.com/WetHat/OnenoteTaggingKit/releases/download/v3.4/SetupTaggingKitWiX.3.4.6897.30653.msi">SetupTaggingKitWiX.3.4.msi</a>
 
 *  See also [Releases](https://github.com/WetHat/OnenoteTaggingKit/releases) for
 release notes and history.
