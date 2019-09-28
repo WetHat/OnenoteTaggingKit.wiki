@@ -51,7 +51,7 @@ Any ideas for improvements? Please create a [feature request](https://github.com
 * [[Manage Settings]]
 * [[Sharing Tag Suggestions with others|Sharing Tag Suggestions]] 
 
-![Logo](https://github.com/WetHat/OnenoteTaggingKit/wiki/images/logo100x100.png
+![Logo](https://github.com/WetHat/OnenoteTaggingKit/wiki/images/logo100x100.png)
 
 # TaggingKit Development
 
