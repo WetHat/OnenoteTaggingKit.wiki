@@ -55,7 +55,7 @@ Any ideas for improvements? Please create a [feature request](https://github.com
 
 # TaggingKit Development
 
-The developer documentation can be found at [here](https://github.com/WetHat/OnenoteTaggingKit/blob/master/TaggingKitSandcastle/Documentation/Home.md)
+The developer documentation can be found at [here](https://github.com/WetHat/OnenoteTaggingKit/blob/master/TaggingKitSandcastle/Documentation/Home.md).
  
 Following tools are required to develop your own version of the _TaggingKit_:
 
