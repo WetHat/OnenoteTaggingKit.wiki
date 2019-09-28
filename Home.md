@@ -53,10 +53,13 @@ Any ideas for improvements? Please create a [feature request](https://github.com
 
 ![Logo](https://github.com/WetHat/OnenoteTaggingKit/wiki/images/logo100x100.png
 
-# TaggingKit Development Requirements
+# TaggingKit Development
+
+The developer documentation can be found at [here](https://github.com/WetHat/OnenoteTaggingKit/blob/master/TaggingKitSandcastle/Documentation/Home.md)
+ 
 Following tools are required to develop your own version of the _TaggingKit_:
 
-* VisualStudio 2017. See [Install Visual Studio 2017](https://docs.microsoft.com/en-us/visualstudio/install/install-visual-studio?view=vs-2017)
+* VisualStudio 2017 or later. See [Install Visual Studio](https://docs.microsoft.com/en-us/visualstudio/install/install-visual-studio)
 * Windows Installer Toolset [WiX](http://wixtoolset.org/).
   Get the [recommemded build](http://wixtoolset.org/releases/)
 * Sandcastle Help File Builder (SHFB) for building help files with the Sandcastle tools.
