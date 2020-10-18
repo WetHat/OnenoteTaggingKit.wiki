@@ -36,6 +36,9 @@
        OneNote page:
 
         ![Page Tags](https://github.com/WetHat/OnenoteTaggingKit/wiki/images/TaggedPage.png)
+
+        **Note!** The tags are represented as editable text, but edits do **not** change the actual page tags.
+        To change page tags the [Tag Pages](https://github.com/WetHat/OnenoteTaggingKit/wiki/Tagging-a-Page) must be used.
      * **Icon in Page Title** - A single OneNote tag is added to the page title:
 
        ![Title Tag](https://github.com/WetHat/OnenoteTaggingKit/wiki/images/TitleTag.png)
