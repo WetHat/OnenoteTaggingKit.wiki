@@ -36,7 +36,7 @@
        OneNote page:
 
         ![Page Tags](https://github.com/WetHat/OnenoteTaggingKit/wiki/images/TaggedPage.png)
-     * **Icon in Page Title ** - A single OneNote tag is added to the page title:
+     * **Icon in Page Title** - A single OneNote tag is added to the page title:
 
        ![Title Tag](https://github.com/WetHat/OnenoteTaggingKit/wiki/images/TitleTag.png)
        
