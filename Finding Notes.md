@@ -4,10 +4,14 @@
   
    ![Find Pges Button](https://github.com/WetHat/OnenoteTaggingKit/wiki/images/FindPagesButton.png)
 
-2. When the _Find Notes_ dialog window opens, you find pages by one of
-   following methods:
-	* [[Find Notes by Tags]]
-	* [[Find notes by facetted search|Facetted Search]] - full text search **plus** tag filtering
-	* [[Finding notes related to the current page|Find Related Notes]]   
-    * [[[Working with Refinement Tags]]
-    * [[Working with the Search Result]]
+2. When the _Find Notes_ dialog window opens, you can find pages by one of
+   following strategies:
+   
+   ### Basic Strategies
+   * [[Find Notes by Tags]] - just using tags to find pages
+   * [[Find notes by facetted search|Facetted Search]] - full text search **including** tags.
+   
+   ### Advanced Strategies
+   * [[Finding Related Notes|Find Related Notes]]   
+   * [[Working with Refinement Tags]]
+   * [[Working with the Search Result]]
