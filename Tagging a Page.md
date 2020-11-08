@@ -75,7 +75,8 @@ or
   does not have any concept of _read-only_, so it is possible to manually edit the
   tags on the page. If manual edits happened the internal tag database of the _OneNote Tagging Kit_
   is _out-of-sync_ with the tags displayed on the page. Press the _re-sync_ button **(5)** to
-  resynchronize the tags with the internal database. Depending on the settings for page content
-  mapping on the [[Preferences|Preferences-Tab]] pressing the _re-sync_ button **(5)** also
-  updates all tages extracted from the page content.
+  resynchronize the tags with the internal database.
+  
+  _Re-syncing_ is also useful to update tag display after tag related configuration changes 
+  with the [[Preferences|Preferences-Tab]] dialog.
 
