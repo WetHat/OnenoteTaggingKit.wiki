@@ -29,7 +29,7 @@ To install or upgrade the add-in please follow the instructions on the [[Tagging
 
 ## System Requirements
 
-* OneNote 2010, 2013, 2016 Desktop
+* OneNote 2010, 2013, 2016, 2019, OneNote 365 Desktop
 * Windows 7, 8, 8.1, 10 (32-bit/64-bit); Windows Server 2008 R2 or later
 * .net 4.5
 
