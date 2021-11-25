@@ -56,7 +56,7 @@ The developer documentation can be found at [here](https://github.com/WetHat/One
  
 Following tools are required to develop your own version of the _TaggingKit_:
 
-* VisualStudio 2017 or later. See [Install Visual Studio](https://docs.microsoft.com/en-us/visualstudio/install/install-visual-studio)
+* VisualStudio 2019 or later. See [Install Visual Studio](https://docs.microsoft.com/en-us/visualstudio/install/install-visual-studio)
 * Windows Installer Toolset [WiX](http://wixtoolset.org/).
   Get the [recommemded build](http://wixtoolset.org/releases/)
 * Sandcastle Help File Builder (SHFB) for building help files with the Sandcastle tools.
